@@ -89,9 +89,6 @@ function App() {
         {isLoading && <LinearProgress sx={{ mb: 2 }} />}
 
         <Box sx={{ mb: 4 }}>
-          <Typography variant="h6" gutterBottom>
-            Step 1: Download Sample Excel
-          </Typography>
           <Button
             variant="contained"
             startIcon={<DownloadIcon />}
@@ -103,17 +100,13 @@ function App() {
         </Box>
 
         <Box component="form" onSubmit={handleSubmit}>
-          <Typography variant="h6" gutterBottom>
-            Step 2: Upload Filled Excel
-          </Typography>
-
           <Box sx={{ mb: 2 }}>
             <Typography variant="body1" gutterBottom>
               Select your parameters:
             </Typography>
             <Box sx={{ display: 'flex', gap: 2, mb: 2, flexWrap: 'wrap' }}>
               <Box>
-                <Typography variant="body2">Min Velocity</Typography>
+                <Typography variant="body2">Minimun Velocity</Typography>
                 <input
                   type="number"
                   step="0.1"
@@ -123,7 +116,7 @@ function App() {
                 />
               </Box>
               <Box>
-                <Typography variant="body2">Max Velocity</Typography>
+                <Typography variant="body2">Maximum Velocity</Typography>
                 <input
                   type="number"
                   step="0.1"
@@ -133,7 +126,7 @@ function App() {
                 />
               </Box>
               <Box>
-                <Typography variant="body2">Min Pipe RHAE</Typography>
+                <Typography variant="body2">Minimum Residual Head in Pipe</Typography>
                 <input
                   type="number"
                   step="1"
@@ -143,7 +136,7 @@ function App() {
                 />
               </Box>
               <Box>
-                <Typography variant="body2">Min Village RHAE</Typography>
+                <Typography variant="body2">Minimum Residual Head in End Junction</Typography>
                 <input
                   type="number"
                   step="1"
@@ -154,7 +147,7 @@ function App() {
               </Box>
               <Box sx={{ mb: 2 }}>
                 <Typography variant="body2" gutterBottom sx={{ fontWeight: 'bold' }}>
-                  IOP List (comma-separated)
+                  Pipe Diameters (comma-separated)
                 </Typography>
                 <TextField
                   fullWidth
